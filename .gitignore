@@ -1,0 +1,14 @@
+# Données locales (contiennent des mots de passe en clair)
+data_gestion.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
