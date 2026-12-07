@@ -84,4 +84,4 @@ Au premier lancement, `data_gestion.json` est créé automatiquement avec des **
 
 ## 👤 Auteur
 
-Projet réalisé par **<Akram saidi>**.
+Projet réalisé par <Akram saidi>.
